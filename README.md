@@ -23,7 +23,7 @@ At GMU PatriotHacks 2025, my team built a working prototype in 60 hours to flag 
 **George Mason University · Undergraduate Teaching Assistant**  
 August 2026 to present
 
-I support four sections of CS 405, Ethics and Law. I hold office hours and give students feedback on trial preparation assignments involving computing ethics and technology law.
+I support four undergraduate course sections, hold office hours, grade assignments, and give students individual feedback.
 
 **Maximus · Systems Engineering Intern, CX AI Innovation**  
 May to October 2026
