@@ -23,7 +23,7 @@ At GMU PatriotHacks 2025, my team built a working prototype in 60 hours to flag 
 **George Mason University · Undergraduate Teaching Assistant**  
 August 2026 to present
 
-I support four undergraduate course sections, hold office hours, grade assignments, and give students individual feedback.
+- I support four undergraduate course sections, hold office hours, grade assignments, and give students individual feedback.
 
 **Maximus · Systems Engineering Intern, CX AI Innovation**  
 May to October 2026
@@ -35,12 +35,12 @@ May to October 2026
 **SyncData.ai · Software Engineer / AI Analyst Intern, CCI Scholar**  
 November 2025 to January 2026
 
-I built React features for reviewing data risks in Fisherman and wrote Python scripts to automate compliance documentation for NIST, ISO 27001, and SOC 2.
+- I built React features for reviewing data risks in Fisherman and wrote Python scripts to automate compliance documentation for NIST, ISO 27001, and SOC 2.
 
 **DLT Solutions (TD SYNNEX) · Accounts Payable Specialist**  
 March 2022 to May 2026
 
-I maintained Power Automate workflows for invoice routing, approvals, and exception handling that cut manual steps by 50%.
+- I maintained Power Automate workflows for invoice routing, approvals, and exception handling that cut manual steps by 50%.
 
 ## Tools I work with
 
