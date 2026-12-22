@@ -42,6 +42,11 @@ March 2022 to May 2026
 
 - I maintained Power Automate workflows for invoice routing, approvals, and exception handling that cut manual steps by 50%.
 
+## Credentials
+
+**[AWS Serverless Demonstrated](https://www.credly.com/badges/36cda771-a6d8-49f5-be6b-e17e5f6eb38e/linked_in_profile)** · Amazon Web Services  
+Microcredential issued December 2026 · Expires December 2027
+
 ## Tools I work with
 
 | Area | Technologies |
