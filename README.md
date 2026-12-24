@@ -28,9 +28,12 @@ August 2026 to present
 **Maximus · Systems Engineering Intern, CX AI Innovation**  
 May to October 2026
 
-- Designed, built, and tested a reusable AI routing layer for the Maximus Virtual Assistant. It supported handoffs among three specialist agents and was designed to work across contact center platforms.
-- Used Claude on Amazon Bedrock and AWS Lambda to classify multiple intents in a single call. I evaluated the results against call transcripts.
-- Diagnosed three critical defects involving hallucinations, JSON parsing, and session state. I verified the fixes with end-to-end regression tests.
+- Built and tested a reusable AI routing layer for the Maximus Virtual Assistant (MVA). The project used 9+ AWS services, including Amazon Connect, Amazon Bedrock, and Amazon Q in Connect.
+- Developed a multi-intent classifier with Claude on Amazon Bedrock and AWS Lambda. Refined prompts and evaluated routing across diverse caller scenarios at scale using real call transcripts.
+- Supported handoffs among 3 specialist AI agents for Account, Repayment, and Appeals with 3-tier identity verification enforced by the backend.
+- Collaborated on REST APIs and real-time WebSocket updates for an Amazon EC2 dashboard with 4 supervisor controls to monitor calls, join conversations, transfer callers to a queue, or return them to the assistant.
+- Diagnosed 3 critical defects involving LLM hallucinations, JSON parsing, and session-state contamination. Verified the fixes through end-to-end regression testing.
+- Pitched the platform to senior leadership, including the VP of Enterprise Platforms, and earned an internship extension to continue development and testing.
 
 **SyncData.ai · Software Engineer / AI Analyst Intern, CCI Scholar**  
 November 2025 to January 2026
