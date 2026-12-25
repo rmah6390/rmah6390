@@ -4,7 +4,7 @@ I’m a computer science senior at **George Mason University**, graduating in **
 
 I’m looking for new grad roles in software engineering, applied AI, systems engineering, and forward deployed engineering.
 
-[Portfolio](https://ridhamahmood.com/) · [LinkedIn](https://www.linkedin.com/in/ridha-mahmood/) · [Email](mailto:rmah6390@gmail.com) · [Ask Ridha-GPT](https://ridha-gpts.netlify.app/)
+[Portfolio](https://ridhamahmood.com/) · [LinkedIn](https://www.linkedin.com/in/ridha-mahmood/) · [Email](mailto:rmah6390@gmail.com) · [Resume PDF](./Ridha_Mahmood_Resume.pdf) · [Ask Ridha-GPT](https://ridha-gpts.netlify.app/)
 
 ## What I’ve built
 
